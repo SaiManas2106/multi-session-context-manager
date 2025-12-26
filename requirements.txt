@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+langchain
+openai
+chromadb
+python-dotenv
+numpy
+pytest
+httpx
+pydantic
+tqdm
